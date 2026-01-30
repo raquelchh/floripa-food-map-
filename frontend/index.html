@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BRASIL FOOD MAP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  
+  <header class="header">
+
+
+      <a href="#" class="logo">
+        <span class="logo__mark"></span>
+        <span class="logo__text"><span class="logo__accent"></span></span>
+      </a>
+      <nav class="nav">
+        <a href="#inicio">Início</a>
+        <a href="#promocoes">Promoções</a>
+        <a href="#regioes">Regiões</a>
+        <a href="#cadastro" class="btn btn--outline">Login / Cadastro</a>
+      </nav>
+      <button class="nav__toggle" aria-label="Abrir menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <nav class="nav--mobile" id="mobileMenu">
+    <a href="#inicio">Início</a>
+    <a href="#promocoes">Promoções</a>
+    <a href="#regioes">Regiões</a>
+    <a href="#cadastro" class="btn btn--outline">Login / Cadastro</a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="container hero__content">
+      <div class="hero__text">
+        <h1><span class="hero__highlight">Qual promoção</span> quer pegar hoje?</h1>
+        <p>Descubra achados em Floripa, São José, Palhoça, Canasvieiras e mais. Coma bem, pague menos.</p>
+        <div class="hero__actions">
+          <a href="#promocoes" class="btn btn--primary">Ver promoções agora</a>
+          <a href="#cadastro" class="btn btn--ghost">Receber por e-mail</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <!-- Ilustração simples com formas (placeholder) -->
+        <div class="art__plate">
+          <div class="art__burger"></div>
+          <div class="art__fries"></div>
+          <div class="art__soda"></div>
+        </div>
+        <div class="art__map"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filtros -->
+  <section class="filters" id="regioes">
+    <div class="container filters__content">
+      <div class="filters__group">
+        <label class="filters__label">Região</label>
+        <select id="filterRegiao">
+          <option value="todos">Todos</option>
+          <option value="florianopolis">Florianópolis</option>
+          <option value="sao-jose">São José</option>
+          <option value="palhoca">Palhoça</option>
+          <option value="canasvieiras">Canasvieiras</option>
+          <option value="bc">Balneário Camboriú</option>
+        </select>
+      </div>
+      <div class="filters__group">
+        <label class="filters__label">Tipo</label>
+        <select id="filterTipo">
+          <option value="todos">Todos</option>
+          <option value="hamburguer">Hambúrguer</option>
+          <option value="pizza">Pizza</option>
+          <option value="pastel">Pastel</option>
+          <option value="caseira">Comida caseira</option>
+          <option value="vegano">Vegano</option>
+        </select>
+      </div>
+      <div class="filters__group filters__search">
+        <label class="filters__label">Buscar</label>
+        <input id="filterBusca" type="search" placeholder="Ex.: X-burguer, combo, marmita..." />
+      </div>
+      <button id="applyFilters" class="btn btn--primary btn--full">Aplicar filtros</button>
+    </div>
+  </section>
+
+  <!-- Promoções -->
+  <section class="promos" id="promocoes">
+    <div class="container">
+      <div class="section__header">
+        <h2>Promoções em destaque</h2>
+        <p>Atualizadas semanalmente. Valores e disponibilidade podem variar por loja.</p>
+      </div>
+
+      <div class="grid" id="promoGrid">
+        <!-- Cards renderizados via JS -->
+      </div>
+
+      <div class="section__actions">
+        <a href="#" class="btn btn--outline">Ver todas as promoções</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cadastro -->
+  <section class="signup" id="cadastro">
+    <div class="container signup__content">
+      <div class="signup__text">
+        <h2>Receba promoções exclusivas toda semana</h2>
+         
+        <ul class="benefits">
+          <li>• Ofertas selecionadas</li>
+          <li>• Vantagens para estudantes e famílias</li>
+          <li>• Novidades em Floripa e cidades próximas</li>
+        </ul>
+      </div>
+      <form class="signup__form" action="#" method="post">
+        <label for="email">Seu e-mail</label>
+        <input id="email" type="email" placeholder="voce@email.com" required />
+        <label for="regiao">Sua região</label>
+        <select id="regiao">
+          <option>Florianópolis</option>
+          <option>São José</option>
+          <option>Palhoça</option>
+          <option>Canasvieiras</option>
+          <option>Balneário Camboriú</option>
+        </select>
+        <button type="submit" class="btn btn--primary btn--full">Cadastrar</button>
+        <small class="form__hint">Ao cadastrar, você pode sair quando quiser.</small>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <div class="footer__brand">
+        <a href="#" class="logo">
+          <span class="logo__mark"></span>
+          <span class="logo__text">BRASIL <span class="logo__accent">FOOD MAP</span></span>
+        </a>
+        <p>O guia de promoções de comida no Brasil, com foco em Floripa e região.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#">Sobre</a>
+        <a href="#">Contato</a>
+        <a href="#">Política de Privacidade</a>
+      </div>
+      <div class="footer__social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="TikTok">TikTok</a>
+      </div>
+    </div>
+    <div class="footer__copy">
+      © 2025 BRASIL FOOD MAP. Todos os direitos reservados.
+    </div>
+  </footer>
+ 
+</body>
+</html>
